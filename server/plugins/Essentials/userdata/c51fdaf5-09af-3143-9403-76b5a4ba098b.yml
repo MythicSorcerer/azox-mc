@@ -1,0 +1,104 @@
+homes:
+  base1:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 8.286899465185144
+    y: 64.0
+    z: 133.14240004801988
+    yaw: -104.0660400390625
+    pitch: 10.349997520446777
+  portal:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -11.806069367168334
+    y: 61.0
+    z: 16.26461975281219
+    yaw: 9.48748779296875
+    pitch: 19.7998104095459
+  end:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 9.701807112081868
+    y: 60.0
+    z: -6.654592992477613
+    yaw: 86.96650695800781
+    pitch: 17.817323684692383
+  base:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -123.81912877936662
+    y: 61.01112864395917
+    z: 122.13991958377733
+    yaw: 93.59942626953125
+    pitch: 21.450092315673828
+  end1:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -2117.699999988079
+    y: 59.0
+    z: 394.2485732244597
+    yaw: -135.9339599609375
+    pitch: 26.967620849609375
+  gunpowder:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -1119.342782011651
+    y: 63.0
+    z: -169.39044237207983
+    yaw: 121.083984375
+    pitch: 14.100239753723145
+  goldfarm:
+    world: 02d2999b-7591-4e03-ad69-552c819ae597
+    world-name: world_nether
+    x: -243.15448988801532
+    y: 222.0
+    z: 54.46752860525655
+    yaw: 36.14075469970703
+    pitch: 37.663795471191406
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 73.63.153.105
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1768152952029
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1768179362049
+  login: 1768179322865
+money: '1000'
+last-account-name: WindClone
+lastlocation:
+  world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+  world-name: world
+  x: 23.998760291915755
+  y: 54.0
+  z: 100.55013482448963
+  yaw: -143.24969482421875
+  pitch: 17.850025177001953
+logoutlocation:
+  world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+  world-name: world
+  x: 24.30000001192093
+  y: 55.0
+  z: 102.91488251369243
+  yaw: 9.9332275390625
+  pitch: 9.599940299987793
+geolocation: San Francisco, California, United States
+mail:
+- legacy: false
+  read: false
+  message: fill out tinyurl.com/azox1-1 for rewards
+  sender-name: Console
+  sender-uuid: 'null'
+  timestamp: 1768094572669
+  expire: 0

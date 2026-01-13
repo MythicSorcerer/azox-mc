@@ -1,0 +1,120 @@
+homes:
+  goldfarm:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -241.59013054194656
+    y: 222.0
+    z: 54.69999998807907
+    yaw: -168.72218322753906
+    pitch: 49.781131744384766
+  base:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 7.483606610384482
+    y: 64.0
+    z: 127.43975001992884
+    yaw: 165.31727600097656
+    pitch: 80.84281921386719
+  trialchamber:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 13.437063531409004
+    y: -24.0
+    z: 59.692629443788725
+    yaw: 175.6224365234375
+    pitch: 15.13957405090332
+  nether:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -185.45773464040454
+    y: 71.0
+    z: 189.74463817449737
+    yaw: 71.78711700439453
+    pitch: 21.268606185913086
+  gunpowderfarm:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -1123.71430344734
+    y: 63.0
+    z: -171.98479664957586
+    yaw: 86.94671630859375
+    pitch: 17.19947052001953
+  village:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -516.6286050516354
+    y: 72.0
+    z: 358.56860069046456
+    yaw: 11.840080261230469
+    pitch: 6.396446704864502
+  netherportal:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 253.30000001192093
+    y: 66.0
+    z: 329.47129075940956
+    yaw: -88.0703125
+    pitch: 49.44880294799805
+  fortress:
+    world: 02d2999b-7591-4e03-ad69-552c819ae597
+    world-name: world_nether
+    x: 115.96175246163246
+    y: 57.0
+    z: -183.47330297687472
+    yaw: -93.2119140625
+    pitch: 24.011234283447266
+  newvillage:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 897.9107429865891
+    y: 70.0
+    z: -469.32545867707194
+    yaw: 30.048095703125
+    pitch: 22.4993896484375
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 12.23.20.238
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1768106921479
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1768261904419
+  login: 1768261904384
+money: '1000'
+last-account-name: ElEcTrOnIc_FoOf
+geolocation: Santa Clara, California, United States
+logoutlocation:
+  world: 2a10be62-4535-4953-a512-f62ba142a462
+  world-name: challenges
+  x: -0.8061566929954493
+  y: -105.08946480790804
+  z: 246.9173644635052
+  yaw: -38.1944580078125
+  pitch: -9.249281883239746
+lastlocation:
+  world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+  world-name: world
+  x: 82.30000001192093
+  y: 61.0
+  z: 137.30000001192093
+  yaw: -89.26016235351562
+  pitch: 90.0
+mail:
+- legacy: false
+  read: false
+  message: fill out tinyurl.com/azox1-1 for rewards
+  sender-name: Console
+  sender-uuid: 'null'
+  timestamp: 1768094572853
+  expire: 0

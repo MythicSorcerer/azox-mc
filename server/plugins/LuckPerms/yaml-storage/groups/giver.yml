@@ -1,0 +1,4 @@
+name: giver
+permissions:
+- essentials.give
+- essentials.give.item-all

@@ -1,0 +1,13 @@
+uuid: 4eeb2c85-da8f-3de3-91af-2dc09fcd3a73
+name: f9es
+primary-group: default
+permissions:
+- minecraft.command.whitelist.*
+- easywhitelist.commands.easywhitelist.add
+- minecraft.bypass.whitelist
+- minecraft.command.whitelist
+- minecraft.command.whitelist.add
+- minecraft.command.whitelist.add.targets
+- minecraft.command.whitelist.list
+parents:
+- default

@@ -1,0 +1,12 @@
+xp: 19.0
+health: 0.0
+hunger: 11
+saturation: 0.0
+location:
+  world: world
+  x: 50.7
+  y: 63.9
+  z: 186.2
+logType: DEATH
+version: v1_21_R8
+deathReason: PROJECTILE (Arrow, Skeleton)

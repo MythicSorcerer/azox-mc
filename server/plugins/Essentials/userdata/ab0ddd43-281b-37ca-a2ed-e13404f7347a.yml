@@ -1,0 +1,112 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 99.31.208.105
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1768285443927
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1768285616333
+  login: 1768284733640
+money: '0'
+last-account-name: rabbidinvad
+logoutlocation:
+  world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+  world-name: world
+  x: 26.76747708433269
+  y: 87.0
+  z: 123.30000001192093
+  yaw: -17.04449462890625
+  pitch: 39.48645782470703
+homes:
+  home:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 721.6154473876591
+    y: 69.0
+    z: 37.6316013819734
+    yaw: 167.31488037109375
+    pitch: 29.62845230102539
+  trading:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 23.652929840207175
+    y: 54.0
+    z: 118.14493721057086
+    yaw: 179.1259307861328
+    pitch: 54.415531158447266
+  nether:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 222.8677276865868
+    y: 7.0
+    z: 74.30000001192093
+    yaw: -108.23307800292969
+    pitch: -2.6289844512939453
+  goldfarm:
+    world: 02d2999b-7591-4e03-ad69-552c819ae597
+    world-name: world_nether
+    x: -242.89701859288905
+    y: 222.0
+    z: 54.66460977080166
+    yaw: -152.6726531982422
+    pitch: 30.211362838745117
+  end:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 99.94751739391607
+    y: 49.0
+    z: 0.7880823389930521
+    yaw: 90.0
+    pitch: 56.066226959228516
+  endexploration:
+    world: 19229584-205e-4bc5-a675-e00bf90104d0
+    world-name: world_the_end
+    x: -2169.699999988079
+    y: 162.0
+    z: 4521.300000011921
+    yaw: -45.618011474609375
+    pitch: 26.52802085876465
+  gunpowder:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -1127.63066604719
+    y: 191.0
+    z: -170.68308464238933
+    yaw: -2.77754282951355
+    pitch: 79.34920501708984
+  enchant:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -127.45359091883796
+    y: 63.5625
+    z: 120.1435389932663
+    yaw: 26.69203758239746
+    pitch: 29.560407638549805
+geolocation: Sunnyvale, California, United States
+lastlocation:
+  world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+  world-name: world
+  x: -2.2852824948291586
+  y: 63.0
+  z: 200.6858862758957
+  yaw: -156.018798828125
+  pitch: 9.967066764831543
+mail:
+- legacy: false
+  read: false
+  message: fill out tinyurl.com/azox1-1 for rewards
+  sender-name: Console
+  sender-uuid: 'null'
+  timestamp: 1768094572830
+  expire: 0

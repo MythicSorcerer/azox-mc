@@ -1,0 +1,12 @@
+xp: 0.0
+health: 0.0
+hunger: 20
+saturation: 2.0
+location:
+  world: world
+  x: 22.3
+  y: 63.0
+  z: 139.7
+logType: DEATH
+version: v1_21_R8
+deathReason: ENTITY_ATTACK (potot0a)

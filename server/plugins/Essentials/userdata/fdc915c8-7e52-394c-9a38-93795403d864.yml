@@ -1,0 +1,57 @@
+homes:
+  n:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world_nether
+    x: -16.805383201050436
+    y: 61.0
+    z: 16.041334629199095
+    yaw: 88.93182
+    pitch: 25.016508
+  e:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -123.9989837557672
+    y: 63.0
+    z: 125.39757436087305
+    yaw: -90.91443
+    pitch: 25.627932
+  v:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 23.350954539017533
+    y: 54.0
+    z: 117.41961361962147
+    yaw: 177.58423
+    pitch: 6.875179
+  l:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 373.5831000911223
+    y: 70.0
+    z: 165.0172061956958
+    yaw: -4.8781357
+    pitch: 18.402098
+  h:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 599.0311300685684
+    y: 200.0
+    z: -392.30000001192093
+    yaw: 0.021508723
+    pitch: 0.009999603
+  b:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 21.69999998807907
+    y: 49.0
+    z: 87.30000001192093
+    yaw: 38.534126
+    pitch: 4.025172
+  xp:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world_nether
+    x: -245.91495286703656
+    y: 221.0
+    z: 52.8759675168514
+    yaw: -75.29331
+    pitch: 10.063936

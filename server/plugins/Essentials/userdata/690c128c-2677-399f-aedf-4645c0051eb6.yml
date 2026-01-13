@@ -1,0 +1,104 @@
+homes:
+  blah:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 2.871715384977789
+    y: 64.0
+    z: 117.93079047794403
+    yaw: 114.4505844116211
+    pitch: 17.999982833862305
+  blah1:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -242.88487568953263
+    y: 128.0
+    z: 50.254902871738615
+    yaw: 7.194580078125
+    pitch: 32.09999465942383
+  blah2:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -160.10086464859336
+    y: 72.0
+    z: 188.8347277753903
+    yaw: -67.05229187011719
+    pitch: 38.69999313354492
+  blah3:
+    world: 02d2999b-7591-4e03-ad69-552c819ae597
+    world-name: world_nether
+    x: -243.19212801011562
+    y: 222.0
+    z: 54.72202727991412
+    yaw: -175.05828857421875
+    pitch: 18.013891220092773
+  mending:
+    world: 2a10be62-4535-4953-a512-f62ba142a462
+    world-name: challenges
+    x: 3.75112646858537
+    y: 36.0
+    z: 310.6181779698816
+    yaw: -24.15708351135254
+    pitch: 53.464935302734375
+  end:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 34.91624395060092
+    y: 61.0
+    z: -5.7657606576053375
+    yaw: -92.58355712890625
+    pitch: 8.067307472229004
+  roll:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -1126.9608328331283
+    y: 101.5
+    z: -173.00843508652014
+    yaw: -8.539681434631348
+    pitch: 29.699888229370117
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 108.65.7.6
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1768270706066
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1768272218583
+  login: 1768272216526
+money: '1000'
+last-account-name: blahblahyeah132
+geolocation: Berkeley, California, United States
+lastlocation:
+  world: 02d2999b-7591-4e03-ad69-552c819ae597
+  world-name: world_nether
+  x: -252.88451651849203
+  y: 128.0
+  z: 42.89869504803705
+  yaw: 146.39093017578125
+  pitch: 4.663830280303955
+logoutlocation:
+  world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+  world-name: world
+  x: -39.19401779518278
+  y: 63.0
+  z: 256.77020423208126
+  yaw: -9.600316047668457
+  pitch: 28.049999237060547
+mail:
+- legacy: false
+  read: false
+  message: fill out tinyurl.com/azox1-1 for rewards
+  sender-name: Console
+  sender-uuid: 'null'
+  timestamp: 1768094572700
+  expire: 0

@@ -1,0 +1,86 @@
+#!/bin/bash
+
+# Continuous RCON whois script
+# Opens connection, queries, closes, then repeats
+
+# Set mode: "preset", "input", or "all"
+MODE="input"
+
+if [ "$MODE" = "preset" ]; then
+    # Preset mode - uses @p selector
+    SELECTORS="@p"
+    USE_LIST=false
+elif [ "$MODE" = "all" ]; then
+    # All players mode - fetch from list each time
+    USE_LIST=true
+else
+    # Input mode - ask for selectors once (comma-separated)
+    read -p "Usernames/Selectors: " SELECTORS
+    # Check if user entered "all"
+    if [ "$SELECTORS" = "all" ]; then
+        USE_LIST=true
+    else
+        USE_LIST=false
+        # Convert comma-separated list to array once for input mode
+        IFS=',' read -ra SELECTOR_ARRAY <<< "$SELECTORS"
+    fi
+fi
+
+while true; do
+    if [ "$USE_LIST" = true ]; then
+        # Fetch player list and store in temp file
+        echo "list" | timeout 2 ./cons > /tmp/playerlist.txt 2>&1
+        
+        player_list=$(grep -i "online:" /tmp/playerlist.txt)
+        if [[ $player_list =~ online:\ (.+)$ ]]; then
+            current_players="${BASH_REMATCH[1]}"
+            # Strip ANSI color codes FIRST, then clean
+            current_players=$(echo "$current_players" | sed 's/\x1b\[[0-9;]*m//g' | tr -d '\r' | xargs)
+            IFS=',' read -ra SELECTOR_ARRAY <<< "$current_players"
+        else
+            echo "Could not fetch player list, retrying..."
+            sleep 1
+            continue
+        fi
+    fi
+    
+    # Query each player with timeout
+    for selector in "${SELECTOR_ARRAY[@]}"; do
+        selector=$(echo "$selector" | xargs)
+        
+        # Skip empty selectors
+        if [ -z "$selector" ]; then
+            continue
+        fi
+        
+        echo "whois $selector" | timeout 3 ./cons > /tmp/whois_$.txt 2>&1
+        
+        # Small delay to ensure output is complete
+        sleep 0.1
+        
+        # Extract Display Name and Position
+        display_name=""
+        position=""
+        
+        while IFS= read -r line; do
+            if [[ $line =~ ^Display\ Name:\ (.+)$ ]]; then
+                display_name="${BASH_REMATCH[1]}"
+            fi
+            if [[ $line =~ ^Position:\ (.+)$ ]]; then
+                position="${BASH_REMATCH[1]}"
+            fi
+        done < /tmp/whois_$.txt
+        
+        if [ -n "$display_name" ] && [ -n "$position" ]; then
+            echo "$display_name: $position"
+        fi
+        
+        rm -f /tmp/whois_$.txt
+    done
+    
+    echo "--"
+    sleep 1
+done
+
+# Cleanup
+rm -f /tmp/playerlist.txt

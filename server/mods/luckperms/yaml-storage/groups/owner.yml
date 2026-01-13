@@ -1,0 +1,10 @@
+name: owner
+permissions:
+- weight.100
+parents:
+- admin
+- member
+- mod
+prefixes:
+- '[owner]':
+    priority: 100

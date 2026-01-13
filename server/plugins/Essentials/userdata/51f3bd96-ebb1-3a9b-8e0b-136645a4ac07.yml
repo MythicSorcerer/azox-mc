@@ -1,0 +1,57 @@
+homes:
+  gold:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world_nether
+    x: -243.75268027245627
+    y: 223.0
+    z: 54.79520354874918
+    yaw: -62.583572
+    pitch: 32.874313
+  crystal:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 110.68469308098543
+    y: -9.0
+    z: 64.46302290389627
+    yaw: 150.59131
+    pitch: 13.741445
+  end:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world_the_end
+    x: 30.30000001192093
+    y: 62.0
+    z: 19.69999998807907
+    yaw: -43.99289
+    pitch: 15.361084
+  cleric:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 24.76249998807907
+    y: 54.0
+    z: 110.30000001192093
+    yaw: -103.731285
+    pitch: 28.780558
+  endcity:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world_the_end
+    x: -3801.3850958523344
+    y: 109.0
+    z: -3715.574745437469
+    yaw: -105.01082
+    pitch: 65.69447
+  savanna:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -821.538074429006
+    y: 71.0
+    z: 810.0194766217841
+    yaw: 48.63788
+    pitch: 2.9558914
+  base:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -117.10473349495088
+    y: 61.0
+    z: 130.9997573364803
+    yaw: -45.948467
+    pitch: 60.37767

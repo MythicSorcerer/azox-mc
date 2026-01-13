@@ -1,0 +1,31 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 73.252.170.54
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1768156922360
+  login: 1768156835515
+money: '1000'
+last-account-name: ItsBirdyrl
+geolocation: Oakland, California, United States
+logoutlocation:
+  world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+  world-name: world
+  x: 94.1677332815675
+  y: 64.0
+  z: 128.9675629284711
+  yaw: 75.99468231201172
+  pitch: 32.37892532348633

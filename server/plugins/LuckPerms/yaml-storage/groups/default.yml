@@ -1,0 +1,26 @@
+name: default
+permissions:
+- ultimateteams.team.*
+- essentials.delhome
+- essentials.discord
+- essentials.discord.markdown
+- essentials.discord.ping
+- essentials.discord.receive
+- essentials.home
+- essentials.home.bed
+- essentials.home.compass
+- essentials.renamehome
+- essentials.sethome
+- essentials.sethome.bed
+- essentials.sethome.multiple
+- essentials.sethome.multiple.<set name>
+- essentials.spawn
+- essentials.tpa
+- essentials.tpacancel
+- essentials.tpaccept
+- essentials.tpahere
+- essentials.warp
+- ultimateteams.team.delhome
+- ultimateteams.team.home
+- ultimateteams.team.sethome
+- ultimateteams.team.warp

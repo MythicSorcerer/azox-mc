@@ -1,0 +1,105 @@
+MyAnimation1:
+  change-interval: 100
+  texts:
+    - '&f-&c--------------'
+    - '&c-&f-&c-------------'
+    - '&c--&f-&c------------'
+    - '&c---&f-&c-----------'
+    - '&c----&f-&c----------'
+    - '&c-----&f-&c---------'
+    - '&c------&f-&c--------'
+    - '&c-------&f-&c-------'
+    - '&c--------&f-&c------'
+    - '&c---------&f-&c-----'
+    - '&c----------&f-&c----'
+    - '&c-----------&f-&c---'
+    - '&c------------&f-&c--'
+    - '&c-------------&f-&c-'
+    - '&c--------------&f-'
+    - '&c-------------&f-&c-'
+    - '&c------------&f-&c--'
+    - '&c-----------&f-&c---'
+    - '&c----------&f-&c----'
+    - '&c---------&f-&c-----'
+    - '&c--------&f-&c------'
+    - '&c-------&f-&c-------'
+    - '&c------&f-&c--------'
+    - '&c-----&f-&c---------'
+    - '&c----&f-&c----------'
+    - '&c---&f-&c-----------'
+    - '&c--&f-&c------------'
+    - '&c-&f-&c-------------'
+    - '&f-&c--------------'
+
+ServerName:
+  change-interval: 800
+  texts:
+    - '&c&lAzox Network'
+    - '&f&lAzox Network'
+    - '&7&lAzox Network'
+
+web:
+  change-interval: 200
+  texts:
+    - '&fwww.azox.net'
+    - '&fwww.azox.net'
+    - '&fwww.azox.net'
+    - '&fwww.azox.net'
+    - '&fwww.azox.net'
+    - '&fwww.azox.net'
+    - '&cw&fww.azox.net'
+    - '&fw&cw&fw.azox.net'
+    - '&fww&cw&f.azox.net'
+    - '&fwww&c.&fazox.net'
+    - '&fwww.&ca&fzox.net'
+    - '&fwww.a&cz&fox.net'
+    - '&fwww.az&co&fx.net'
+    - '&fwww.azo&cx&f.net'
+    - '&fwww.azox&c.&fnet'
+    - '&fwww.azox.&cn&fet'
+    - '&fwww.azox.n&ce&ft'
+    - '&fwww.azox.ne&ct'
+    - '&fwww.azox.net'
+    - '&fwww.azox.net'
+    - '&fwww.azox.net'
+    - '&fwww.azox.net'
+    - '&fwww.azox.net'
+    - '&fwww.azox.net'
+
+discord:
+  change-interval: 2000
+  texts:
+    - '&fdiscord.gg/WvVmQYT4cb'
+    - '&cdiscord.gg/WvVmQYT4cb'
+
+Welcome:
+  change-interval: 600
+  texts:
+    - '&c&lW_'
+    - '&c&lWe_'
+    - '&c&lWel_'
+    - '&c&lWelc_'
+    - '&c&lWelco_'
+    - '&c&lWelcom_'
+    - '&c&lWelcome_'
+    - '&c&lWelcome_'
+    - '&c&lWelcome_'
+    - '&c&lWelcom_'
+    - '&c&lWelco_'
+    - '&c&lWelc_'
+    - '&c&lWel_'
+    - '&c&lWe_'
+    - '&c&lW_'
+
+time:
+  change-interval: 3000
+  texts:
+    - '&7Time: &f%time%'
+    - '&7Date: &f%date%'
+
+barcolors:
+  change-interval: 2000
+  texts:
+    - RED
+    - WHITE
+    - RED

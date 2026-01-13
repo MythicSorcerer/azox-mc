@@ -1,0 +1,11 @@
+xp: 0.0
+health: 0.0
+hunger: 10
+saturation: 0.0
+location:
+  world: world
+  x: 56.9
+  y: -3.9
+  z: 114.0
+logType: JOIN
+version: v1_21_R8

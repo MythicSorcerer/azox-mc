@@ -1,0 +1,12 @@
+uuid: c12e4eaf-a6aa-3d33-981f-c6e9d9e8de11
+name: MythicSorcerer
+primary-group: default
+permissions:
+- luckperms.*
+- starterkit.*
+- '*'
+parents:
+- default
+meta:
+- lp-editor-key:
+    value: l5nphpYo9mt7LgWbzK99yIvZpww=

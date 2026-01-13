@@ -1,0 +1,85 @@
+#!/bin/bash
+
+# Debug script to diagnose RCON issues
+# Run this and check debug.txt in the same directory
+
+DEBUG_FILE="./debug.txt"
+
+echo "=== RCON Debug Script ===" > "$DEBUG_FILE"
+echo "Timestamp: $(date)" >> "$DEBUG_FILE"
+echo "" >> "$DEBUG_FILE"
+
+# Test 1: Get player list
+echo "=== TEST 1: Fetching player list ===" >> "$DEBUG_FILE"
+echo "list" | timeout 3 ./cons > ./list_output.txt 2>&1
+cat ./list_output.txt >> "$DEBUG_FILE"
+echo "" >> "$DEBUG_FILE"
+
+# Parse the player list
+player_list=$(grep -i "online:" ./list_output.txt)
+echo "=== Parsed player list line ===" >> "$DEBUG_FILE"
+echo "'$player_list'" >> "$DEBUG_FILE"
+echo "" >> "$DEBUG_FILE"
+
+if [[ $player_list =~ online:\ (.+)$ ]]; then
+    raw_players="${BASH_REMATCH[1]}"
+    echo "=== Raw players extracted ===" >> "$DEBUG_FILE"
+    echo "'$raw_players'" >> "$DEBUG_FILE"
+    echo "" >> "$DEBUG_FILE"
+    
+    # Clean it up
+    clean_players=$(echo "$raw_players" | tr -d '\r' | xargs)
+    echo "=== Cleaned players ===" >> "$DEBUG_FILE"
+    echo "'$clean_players'" >> "$DEBUG_FILE"
+    echo "" >> "$DEBUG_FILE"
+    
+    # Split into array
+    IFS=',' read -ra PLAYER_ARRAY <<< "$clean_players"
+    
+    echo "=== Player array (${#PLAYER_ARRAY[@]} players) ===" >> "$DEBUG_FILE"
+    for i in "${!PLAYER_ARRAY[@]}"; do
+        player=$(echo "${PLAYER_ARRAY[$i]}" | xargs)
+        echo "Player [$i]: '$player' (length: ${#player})" >> "$DEBUG_FILE"
+    done
+    echo "" >> "$DEBUG_FILE"
+    
+    # Test 2: Query each player
+    echo "=== TEST 2: Querying each player ===" >> "$DEBUG_FILE"
+    for i in "${!PLAYER_ARRAY[@]}"; do
+        player=$(echo "${PLAYER_ARRAY[$i]}" | xargs)
+        
+        if [ -z "$player" ]; then
+            echo "Player [$i]: EMPTY - skipping" >> "$DEBUG_FILE"
+            continue
+        fi
+        
+        echo "" >> "$DEBUG_FILE"
+        echo "--- Querying player [$i]: '$player' ---" >> "$DEBUG_FILE"
+        
+        echo "whois $player" | timeout 3 ./cons > "./whois_player_${i}.txt" 2>&1
+        
+        echo "Raw output:" >> "$DEBUG_FILE"
+        cat "./whois_player_${i}.txt" >> "$DEBUG_FILE"
+        echo "" >> "$DEBUG_FILE"
+        
+        # Extract info
+        display_name=""
+        position=""
+        
+        while IFS= read -r line; do
+            if [[ $line =~ ^Display\ Name:\ (.+)$ ]]; then
+                display_name="${BASH_REMATCH[1]}"
+            fi
+            if [[ $line =~ ^Position:\ (.+)$ ]]; then
+                position="${BASH_REMATCH[1]}"
+            fi
+        done < "./whois_player_${i}.txt"
+        
+        echo "Extracted Display Name: '$display_name'" >> "$DEBUG_FILE"
+        echo "Extracted Position: '$position'" >> "$DEBUG_FILE"
+    done
+fi
+
+echo "" >> "$DEBUG_FILE"
+echo "=== Debug complete ===" >> "$DEBUG_FILE"
+echo "Check debug.txt and whois_player_*.txt files for details" >> "$DEBUG_FILE"

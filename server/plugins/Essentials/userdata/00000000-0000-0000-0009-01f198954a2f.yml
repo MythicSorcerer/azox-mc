@@ -1,0 +1,17 @@
+homes:
+  spawn:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 64.33267
+    y: 64.0
+    z: 141.1607
+    yaw: -77.72104
+    pitch: 10.85733
+  mines:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 141.74149
+    y: 64.0
+    z: 91.09252
+    yaw: -82.55114
+    pitch: 16.478134

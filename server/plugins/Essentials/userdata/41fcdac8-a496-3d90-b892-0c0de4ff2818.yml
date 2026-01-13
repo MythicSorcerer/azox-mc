@@ -1,0 +1,41 @@
+homes:
+  goldexp:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world_nether
+    x: -245.1316903193107
+    y: 221.0
+    z: 52.86019767502504
+    yaw: -57.24618
+    pitch: 18.77761
+  end:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world_the_end
+    x: 100.57962182576387
+    y: 49.0
+    z: 0.6604008318739529
+    yaw: 94.79999
+    pitch: 34.49999
+  endcity:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world_the_end
+    x: 1019.5842744840205
+    y: 103.0
+    z: -3797.625114920156
+    yaw: 15.443424
+    pitch: 52.952553
+  top:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 720.7677662433081
+    y: 137.0
+    z: 30.004726109169017
+    yaw: 165.78784
+    pitch: 39.0
+  home:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 721.4035836913758
+    y: 63.0
+    z: 36.46960615839822
+    yaw: 177.03395
+    pitch: 31.350021

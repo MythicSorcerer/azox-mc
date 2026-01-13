@@ -1,0 +1,112 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 71.198.114.182
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1768285564103
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1768285678039
+  login: 1768282525577
+money: '0'
+last-account-name: WalnutTasteBad
+logoutlocation:
+  world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+  world-name: world
+  x: 118.57015183184673
+  y: 67.0
+  z: 227.40162092052637
+  yaw: -121.4100341796875
+  pitch: 8.579758644104004
+homes:
+  base:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 2.7472734556524467
+    y: 64.0
+    z: 123.23273385003412
+    yaw: 65.77288818359375
+    pitch: 35.49381637573242
+  end:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -1088.975696300926
+    y: -42.0
+    z: -1212.2836965858028
+    yaw: -177.0527801513672
+    pitch: 53.56281280517578
+  portal:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 64.30000001192093
+    y: 68.0
+    z: 6.306638641061962
+    yaw: 19.37005615234375
+    pitch: 17.92856216430664
+  trident_farm:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 597.8348315692471
+    y: 200.0
+    z: -394.03515890677795
+    yaw: -90.1058349609375
+    pitch: 53.276485443115234
+  creeper:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -1123.3050015572016
+    y: 63.0
+    z: -164.5432617025654
+    yaw: -146.98391723632812
+    pitch: 18.002315521240234
+  stash:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -5587.300000011921
+    y: 8.0
+    z: 8993.300000011921
+    yaw: 32.010498046875
+    pitch: 24.767318725585938
+  trap:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 19.382843200680757
+    y: -59.0
+    z: 146.27377513285407
+    yaw: 137.3666534423828
+    pitch: 31.532127380371094
+  goldfarm:
+    world: 02d2999b-7591-4e03-ad69-552c819ae597
+    world-name: world_nether
+    x: -242.38115035297943
+    y: 222.0
+    z: 54.67330198145967
+    yaw: -172.6409454345703
+    pitch: 36.87769317626953
+lastlocation:
+  world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+  world-name: world
+  x: -6.277652353988981
+  y: 41.25366460831914
+  z: 214.89345893505347
+  yaw: 32.82843017578125
+  pitch: -41.19042205810547
+geolocation: Santa Clara, California, United States
+mail:
+- legacy: false
+  read: false
+  message: fill out tinyurl.com/azox1-1 for rewards
+  sender-name: Console
+  sender-uuid: 'null'
+  timestamp: 1768094572810
+  expire: 0

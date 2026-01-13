@@ -1,0 +1,25 @@
+homes:
+  home:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 0.782494053106741
+    y: 64.0
+    z: 124.363645833246
+    yaw: 64.786255
+    pitch: 33.577652
+  '2':
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world_the_end
+    x: -52.24164746884891
+    y: 58.0
+    z: 16.76888742615164
+    yaw: 84.7251
+    pitch: 90.0
+  '3':
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -880.4163821380065
+    y: 95.0
+    z: -453.0109899783589
+    yaw: -164.4523
+    pitch: 23.116362

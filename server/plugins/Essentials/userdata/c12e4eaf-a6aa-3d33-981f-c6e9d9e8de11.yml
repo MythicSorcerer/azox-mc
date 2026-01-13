@@ -1,0 +1,263 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 73.241.51.116
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1768263533757
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1768285093443
+  login: 1768285089741
+money: '714.00'
+last-account-name: MythicSorcerer
+lastlocation:
+  world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+  world-name: world
+  x: -122.41095957238791
+  y: 63.0
+  z: 130.22956135362716
+  yaw: -81.726318359375
+  pitch: 32.24997329711914
+logoutlocation:
+  world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+  world-name: world
+  x: 69.62310449390235
+  y: 64.0
+  z: 176.6480484344582
+  yaw: -98.55289459228516
+  pitch: 62.69114303588867
+homes:
+  spawn:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 10.79358763010959
+    y: 64.0
+    z: 138.6893404622335
+    yaw: 119.99996948242188
+    pitch: 24.300037384033203
+  home:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 31.435988627389808
+    y: 66.0
+    z: 135.80422622005767
+    yaw: 112.95132446289062
+    pitch: 37.46074676513672
+  fortress:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -228.20124670072897
+    y: 65.0
+    z: 199.69999273887424
+    yaw: 14.24749755859375
+    pitch: 19.457378387451172
+  village:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -885.0749999880791
+    y: 99.0
+    z: -415.4979872855332
+    yaw: 7.82073974609375
+    pitch: 36.74998474121094
+  water:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -21.05618358451296
+    y: 62.0
+    z: 110.50547950008715
+    yaw: 94.2394790649414
+    pitch: 74.91452026367188
+  outpost:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -230.43746653587044
+    y: 71.0
+    z: 349.2340789753268
+    yaw: 53.82470703125
+    pitch: 19.11748504638672
+  mines:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 25.39690964187744
+    y: -60.0
+    z: 43.40723852556806
+    yaw: -7.277057647705078
+    pitch: 25.65001106262207
+  brewery:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -224.69835349430852
+    y: 128.0
+    z: -122.84809413486724
+    yaw: -4.94921875
+    pitch: 21.449987411499023
+  trading:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 24.69999998807907
+    y: 54.0
+    z: 112.82952418936628
+    yaw: 112.0509033203125
+    pitch: 15.299954414367676
+  emanfarm:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 33.46215013816319
+    y: 58.0
+    z: -214.36517522479403
+    yaw: 179.28253173828125
+    pitch: 17.099933624267578
+  farbase:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 20046.613082887394
+    y: 1.0
+    z: 5.300000011920929
+    yaw: 5.48095703125
+    pitch: 88.64999389648438
+  creeperfarmafk:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -1126.6712660537953
+    y: 190.0
+    z: -169.30000001192093
+    yaw: 121.92529296875
+    pitch: 62.46515655517578
+  crystaltrap:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 45.1818679335767
+    y: 63.9375
+    z: 174.77391425179368
+    yaw: 61.196224212646484
+    pitch: 4.315549850463867
+  sugarcane:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -92.73375682375658
+    y: 63.0
+    z: 90.79352381747674
+    yaw: 110.96516418457031
+    pitch: 31.30951690673828
+  gunpowder:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -1123.7073697881763
+    y: 63.0
+    z: -164.99787661774238
+    yaw: -178.3395233154297
+    pitch: 45.599998474121094
+  creeperafkbetter:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -1140.699999988079
+    y: 180.0
+    z: -174.69999998807907
+    yaw: -70.82479858398438
+    pitch: 88.26512145996094
+  mountain:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -683.2840033564927
+    y: 144.0
+    z: -197.3790996022663
+    yaw: 5.546215534210205
+    pitch: 32.400001525878906
+  gold:
+    world: 02d2999b-7591-4e03-ad69-552c819ae597
+    world-name: world_nether
+    x: -245.93360354898667
+    y: 221.0
+    z: 53.71243087255691
+    yaw: -119.0272216796875
+    pitch: 28.350000381469727
+  end:
+    world: 19229584-205e-4bc5-a675-e00bf90104d0
+    world-name: world_the_end
+    x: 89.96288133056308
+    y: 59.0
+    z: -4.769748715373375
+    yaw: 53.10023880004883
+    pitch: 23.100074768066406
+  bunker:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 20005.83464003103
+    y: 8.0
+    z: 4.5594323839995345
+    yaw: 108.62205505371094
+    pitch: 29.549972534179688
+  go:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 20.369394565874067
+    y: 63.0
+    z: 133.69999998807907
+    yaw: -0.16442976891994476
+    pitch: 24.74993133544922
+  pk:
+    world: 2a10be62-4535-4953-a512-f62ba142a462
+    world-name: challenges
+    x: 1.4094559829312756
+    y: 61.0
+    z: 86.35011965016028
+    yaw: -1.4999545812606812
+    pitch: 38.549983978271484
+  half:
+    world: 2a10be62-4535-4953-a512-f62ba142a462
+    world-name: challenges
+    x: 1.6077656953672643
+    y: 61.0
+    z: 117.68427204532199
+    yaw: 2.6999192237854004
+    pitch: 37.20002365112305
+  morehalf:
+    world: 2a10be62-4535-4953-a512-f62ba142a462
+    world-name: challenges
+    x: 1.447993614667353
+    y: 61.0
+    z: 132.31806261397574
+    yaw: 179.999267578125
+    pitch: 30.300039291381836
+  climb:
+    world: 2a10be62-4535-4953-a512-f62ba142a462
+    world-name: challenges
+    x: 1.4030684659702
+    y: 61.0
+    z: 150.2103112600954
+    yaw: 4.49951171875
+    pitch: 30.75008773803711
+  drop:
+    world: 2a10be62-4535-4953-a512-f62ba142a462
+    world-name: challenges
+    x: 1.5321817589422941
+    y: 81.0
+    z: 202.0641094831136
+    yaw: 0.2995120882987976
+    pitch: 36.15013122558594
+  climbhalf:
+    world: 2a10be62-4535-4953-a512-f62ba142a462
+    world-name: challenges
+    x: 1.552832483514511
+    y: 77.0
+    z: 192.75489917081276
+    yaw: -0.1504879742860794
+    pitch: 35.100120544433594
+mail:
+- legacy: false
+  read: true
+  message: fill out tinyurl.com/azox1-1 for rewards
+  sender-name: Console
+  sender-uuid: 'null'
+  timestamp: 1768094572759
+  expire: 0

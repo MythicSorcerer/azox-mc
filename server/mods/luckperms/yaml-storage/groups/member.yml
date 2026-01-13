@@ -1,0 +1,6 @@
+name: member
+permissions:
+- weight.10
+prefixes:
+- '[member]':
+    priority: 10

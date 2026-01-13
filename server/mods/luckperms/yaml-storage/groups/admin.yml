@@ -1,0 +1,9 @@
+name: admin
+permissions:
+- weight.30
+parents:
+- member
+- mod
+prefixes:
+- '[admin]':
+    priority: 30

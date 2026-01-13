@@ -1,0 +1,7 @@
+name: vip
+permissions:
+- essentials.whitelist
+- minecraft.command.whitelist
+- simplewhitelist
+- simplewhitelist.command
+- weight.10

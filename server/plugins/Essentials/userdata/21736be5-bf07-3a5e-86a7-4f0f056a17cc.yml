@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 99.42.143.206
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1768285219651
+  login: 1768283073507
+money: '1000'
+last-account-name: Manwithbbc123
+geolocation: San Jose, California, United States
+lastlocation:
+  world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+  world-name: world
+  x: 140.79053502994384
+  y: 64.0
+  z: 94.16189835058242
+  yaw: 91.2587890625
+  pitch: 16.894432067871094
+logoutlocation:
+  world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+  world-name: world
+  x: 42.66548832662012
+  y: 57.0
+  z: 154.30000001192093
+  yaw: -5.3999762535095215
+  pitch: -1.3499947786331177

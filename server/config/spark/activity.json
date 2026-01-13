@@ -1,0 +1,67 @@
+[
+  {
+    "user": {
+      "type": "player",
+      "name": "MythicSorcerer",
+      "uniqueId": "c12e4eaf-a6aa-3d33-981f-c6e9d9e8de11"
+    },
+    "time": 1767886255832,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/UkhlRA205c"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "MythicSorcerer",
+      "uniqueId": "c12e4eaf-a6aa-3d33-981f-c6e9d9e8de11"
+    },
+    "time": 1767886054916,
+    "type": "Profiler (live)",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/TXNttp8Sm9"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "MythicSorcerer",
+      "uniqueId": "c12e4eaf-a6aa-3d33-981f-c6e9d9e8de11"
+    },
+    "time": 1767886049246,
+    "type": "Profiler (live)",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/ZrRMYsjR2j"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "MythicSorcerer",
+      "uniqueId": "c12e4eaf-a6aa-3d33-981f-c6e9d9e8de11"
+    },
+    "time": 1766452418129,
+    "type": "Profiler (live)",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/WisIC3fMrF"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "MythicSorcerer",
+      "uniqueId": "c12e4eaf-a6aa-3d33-981f-c6e9d9e8de11"
+    },
+    "time": 1766451442552,
+    "type": "Profiler (live)",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/cOaW3pd6Z7"
+    }
+  }
+]

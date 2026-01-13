@@ -1,0 +1,120 @@
+homes:
+  end:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 98.77224251058988
+    y: 49.0
+    z: -1.3685782694819366
+    yaw: -13.499568939208984
+    pitch: 16.700326919555664
+  home:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 22.999453760480964
+    y: 54.0
+    z: 116.0926083014516
+    yaw: 83.68450927734375
+    pitch: 6.322863578796387
+  gunpowder:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -1117.3673616100282
+    y: 63.0
+    z: -165.6477458716469
+    yaw: -1.8502197265625
+    pitch: 85.25907897949219
+  netherportal:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -15.46959405413966
+    y: 61.0
+    z: 16.755081529934873
+    yaw: 147.3282470703125
+    pitch: 17.99513816833496
+  farm:
+    world: 02d2999b-7591-4e03-ad69-552c819ae597
+    world-name: world_nether
+    x: -242.43658528538504
+    y: 222.0
+    z: 53.543837088064265
+    yaw: -139.696044921875
+    pitch: 19.989360809326172
+  overportal:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -134.05383044355014
+    y: 63.0
+    z: 126.31458039065092
+    yaw: 67.21319580078125
+    pitch: 53.96893310546875
+  gold:
+    world: 02d2999b-7591-4e03-ad69-552c819ae597
+    world-name: world_nether
+    x: -241.34201280233881
+    y: 222.0
+    z: 54.69999998807907
+    yaw: 178.64247131347656
+    pitch: 6.085631847381592
+  stash:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -5595.738613789861
+    y: 7.0
+    z: 8997.207090508635
+    yaw: -36.24645233154297
+    pitch: 35.47939682006836
+  base:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -626.3000000119209
+    y: 65.0
+    z: 250.69999998807907
+    yaw: -67.06350708007812
+    pitch: 15.722527503967285
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 23.119.127.216
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1768284535068
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1768285735235
+  login: 1768284396932
+money: '1000'
+last-account-name: potot0a
+lastlocation:
+  world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+  world-name: world
+  x: -627.6609637887871
+  y: 65.0
+  z: 250.14621050892262
+  yaw: 93.16162109375
+  pitch: 30.65640640258789
+logoutlocation:
+  world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+  world-name: world
+  x: 122.44399825467796
+  y: 67.0
+  z: 225.40446068060896
+  yaw: 116.68914794921875
+  pitch: 34.60582733154297
+geolocation: San Jose, California, United States
+mail:
+- legacy: false
+  read: false
+  message: fill out tinyurl.com/azox1-1 for rewards
+  sender-name: Console
+  sender-uuid: 'null'
+  timestamp: 1768094572660
+  expire: 0

@@ -1,0 +1,112 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 24.130.24.143
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1768282635287
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1768285988644
+  login: 1768285208840
+money: '1000'
+last-account-name: acadeee
+geolocation: San Jose, California, United States
+logoutlocation:
+  world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+  world-name: world
+  x: 85.8481222841072
+  y: 62.0
+  z: 152.18976955356553
+  yaw: -126.48298645019531
+  pitch: -19.9500675201416
+homes:
+  dead:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 93.05077048362034
+    y: 69.0
+    z: 290.90213048512135
+    yaw: 52.6234130859375
+    pitch: 2.2663774490356445
+  chest:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -210.17351261617713
+    y: 67.0
+    z: -500.65868175771544
+    yaw: -168.56668090820312
+    pitch: 43.04142761230469
+  mine:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -275.69999998807907
+    y: -33.0
+    z: -506.89490752869443
+    yaw: -143.10015869140625
+    pitch: 72.00004577636719
+  spawn:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 20.0
+    y: 64.0
+    z: 140.0
+    yaw: 0.0
+    pitch: 0.0
+  farm:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 74.71563293393665
+    y: 63.0
+    z: 217.5032179118884
+    yaw: -74.54993438720703
+    pitch: 59.399986267089844
+  fortress:
+    world: 02d2999b-7591-4e03-ad69-552c819ae597
+    world-name: world_nether
+    x: 66.30000001192093
+    y: 63.0
+    z: -180.28467494147947
+    yaw: -101.40658569335938
+    pitch: 31.649982452392578
+  village:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 868.5
+    y: 70.0
+    z: -361.5
+    yaw: 160.408203125
+    pitch: 11.69914436340332
+  anotherbase:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -124.5526024784286
+    y: 63.0
+    z: 125.76249998807907
+    yaw: -39.74999237060547
+    pitch: 6.7500433921813965
+lastlocation:
+  world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+  world-name: world
+  x: 22.039766808342275
+  y: 67.17675927506424
+  z: 152.90371137370505
+  yaw: 143.5511474609375
+  pitch: 42.0
+mail:
+- legacy: false
+  read: false
+  message: fill out tinyurl.com/azox1-1 for rewards
+  sender-name: Console
+  sender-uuid: 'null'
+  timestamp: 1768094572663
+  expire: 0

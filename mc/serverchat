@@ -1,0 +1,51 @@
+#!/bin/bash
+
+# RCON Chat Script with Custom Entity
+# Allows sending messages through RCON that appear as a custom named entity
+
+# Configuration
+ENTITY_NAME="Server (George)"
+COLOR="dark_red"  # Uncomment and modify summon command to re-enable color
+
+# RCON connection script (assumes ./cons is your RCON client)
+RCON_CLIENT="./cons"
+
+# Forceload the chunk where entity will spawn
+echo "forceload add 0 0" | timeout 2 $RCON_CLIENT > /dev/null 2>&1
+
+# Kill any previous entity instances
+echo "kill @e[tag=rconentity]" | timeout 2 $RCON_CLIENT > /dev/null 2>&1
+
+# Summon the new entity with simple name (plain string, no JSON)
+SUMMON_CMD="summon minecraft:armor_stand 0 500 0 {CustomName:\"$ENTITY_NAME\",Invulnerable:1b,NoGravity:1b,PersistenceRequired:1b,Silent:1b,Tags:[\"rconentity\"],active_effects:[{id:\"minecraft:invisibility\",duration:-1,show_particles:0b}],Invisible:1b,Marker:1b}"
+
+# To re-enable color, replace the line above with:
+# SUMMON_CMD="summon minecraft:armor_stand 0 500 0 {CustomName:\"[\\\"\\\",{\\\"text\\\":\\\"$ENTITY_NAME\\\",\\\"color\\\":\\\"$COLOR\\\"}]\",Invulnerable:1b,NoGravity:1b,PersistenceRequired:1b,Silent:1b,Tags:[\"rconentity\"],active_effects:[{id:\"minecraft:invisibility\",duration:-1,show_particles:0b}],Invisible:1b,Marker:1b}"
+
+echo "$SUMMON_CMD" | timeout 2 $RCON_CLIENT > /dev/null 2>&1
+
+# Small delay to ensure entity is spawned
+sleep 0.2
+
+echo "Connected to server entity."
+
+# Interactive prompt loop
+while true; do
+    read -p ">> " message
+    
+    # Exit conditions
+    if [ "$message" = "exit" ] || [ "$message" = "quit" ] || [ -z "$message" ]; then
+        if [ "$message" = "exit" ] || [ "$message" = "quit" ]; then
+            echo "Disconnecting..."
+            break
+        fi
+        continue
+    fi
+    
+    # Send message as the entity
+    SAY_CMD="execute as @e[tag=rconentity,limit=1] run say $message"
+    echo "$SAY_CMD" | timeout 2 $RCON_CLIENT > /dev/null 2>&1
+done
+
+# Cleanup on exit
+echo "kill @e[tag=rconentity]" | timeout 2 $RCON_CLIENT > /dev/null 2>&1

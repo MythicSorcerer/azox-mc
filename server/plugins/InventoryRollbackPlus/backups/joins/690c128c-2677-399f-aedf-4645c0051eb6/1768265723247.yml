@@ -1,0 +1,11 @@
+xp: 0.0
+health: 9.0
+hunger: 20
+saturation: 0.0
+location:
+  world: challenges
+  x: 25.3
+  y: 58.1
+  z: -67.7
+logType: JOIN
+version: v1_21_R8

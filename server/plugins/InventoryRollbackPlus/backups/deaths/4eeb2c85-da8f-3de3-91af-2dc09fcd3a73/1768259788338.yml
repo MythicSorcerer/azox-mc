@@ -1,0 +1,12 @@
+xp: 0.0
+health: 0.0
+hunger: 16
+saturation: 0.0
+location:
+  world: challenges
+  x: -6.8
+  y: -64.1
+  z: 93.3
+logType: DEATH
+version: v1_21_R8
+deathReason: VOID

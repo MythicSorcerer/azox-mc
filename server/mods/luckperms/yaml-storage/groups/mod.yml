@@ -1,0 +1,8 @@
+name: mod
+permissions:
+- weight.20
+parents:
+- member
+prefixes:
+- '[mod]':
+    priority: 20

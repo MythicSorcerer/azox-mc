@@ -1,0 +1,42 @@
+{
+  "homes": {
+    "defaultLimit": 30,
+    "homesLimits": [
+      {
+        "permission": "vip",
+        "limit": 20,
+        "stacks": false
+      }
+    ]
+  },
+  "tpa": {
+    "expiry": 6000
+  },
+  "commands": {
+    "allowPartialNames": true
+  },
+  "teleportation": {
+    "waitingPeriod": {
+      "period": 0,
+      "cancellation": {
+        "damage": true,
+        "maxMoveDistance": 1
+      }
+    },
+    "savedBackLocations": 32,
+    "saveBackCommandLocation": true
+  },
+  "itemEdit": {
+    "name": {
+      "maxLength": 50,
+      "experienceLevelCost": 1
+    },
+    "lore": {
+      "maxLength": 50,
+      "maxLines": 5,
+      "experienceLevelCost": 1
+    }
+  },
+  "ignoreCommandSpyCommands": [
+  ]
+}

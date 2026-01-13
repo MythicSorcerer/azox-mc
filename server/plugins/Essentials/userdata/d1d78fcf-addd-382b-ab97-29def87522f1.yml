@@ -1,0 +1,25 @@
+homes:
+  spawn:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -2.699999988079071
+    y: 64.5625
+    z: 120.30000001192093
+    yaw: -87.78497
+    pitch: 56.135372
+  nether:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -131.04273394738007
+    y: 63.0
+    z: 127.66247318493562
+    yaw: -159.40677
+    pitch: 32.491783
+  high:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -123.55064745706227
+    y: 145.79673560066868
+    z: 122.0013932858397
+    yaw: -1.2761841
+    pitch: 55.83025

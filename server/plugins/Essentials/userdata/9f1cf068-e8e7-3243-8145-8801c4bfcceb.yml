@@ -1,0 +1,25 @@
+homes:
+  pale_forest:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -4732.6490767569385
+    y: 112.0
+    z: -343.7897661944179
+    yaw: 164.64783
+    pitch: -3.4991045
+  My_home:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 60.66058580788803
+    y: 69.0
+    z: -11.845346077617476
+    yaw: -10.211123
+    pitch: 16.871061
+  trail_ruins:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -4205.979198794732
+    y: 69.0
+    z: -2145.300506379204
+    yaw: -149.58397
+    pitch: 20.163008

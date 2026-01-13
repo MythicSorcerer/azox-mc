@@ -1,0 +1,20 @@
+# LuckPerms UUID lookup cache
+6cc58404-3b60-3fec-b2de-59a0954a5f19:acadeee
+c51fdaf5-09af-3143-9403-76b5a4ba098b:WindClone
+690c128c-2677-399f-aedf-4645c0051eb6:blahblahyeah132
+21736be5-bf07-3a5e-86a7-4f0f056a17cc:Manwithbbc123
+e0d6cd11-ef0e-3d39-bc4b-b2c7a362605c:Errddd
+41fcdac8-a496-3d90-b892-0c0de4ff2818:potatonapsack
+fae24770-a9dc-3e25-bfd8-af53c18301c9:popiiumaa
+ab0ddd43-281b-37ca-a2ed-e13404f7347a:rabbidinvad
+a81ae5d9-6bcd-3731-821d-b03cf08b273e:mrkermita
+24c8b21b-7ac0-3e89-8b4c-73f4b61a3356:botnumberone4
+a66b7c40-cba3-33bd-831b-56b7af4b31a2:potot0a
+4eeb2c85-da8f-3de3-91af-2dc09fcd3a73:f9es
+c12e4eaf-a6aa-3d33-981f-c6e9d9e8de11:MythicSorcerer
+85300aa4-013f-39c8-8c19-cbbda2cce413:tomatopotato1726
+64b1f15f-c9a2-3c95-b696-834db7eb76b3:WalnutTasteBad
+4e311c2c-f2c0-3f3c-bf82-5ce3e4d39f48:PlanMC
+5ee83701-8f97-3992-acdd-4fe544e3298c:nubs4you
+15e0444a-7634-3f6b-97e6-5d8c4430b253:GayButtShrek
+daa9205c-59d3-3a78-9477-50421ebaabef:ElEcTrOnIc_FoOf

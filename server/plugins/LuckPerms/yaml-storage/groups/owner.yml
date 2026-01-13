@@ -1,0 +1,9 @@
+name: owner
+permissions:
+- '*'
+- weight.200
+parents:
+- vip
+prefixes:
+- '[A] ':
+    priority: 200

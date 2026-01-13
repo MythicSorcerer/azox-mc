@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 12.23.20.238
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1768262671454
+  login: 1768261085845
+money: '1000'
+last-account-name: nubs4you
+geolocation: Santa Clara, California, United States
+lastlocation:
+  world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+  world-name: world
+  x: 12.5
+  y: 64.0
+  z: 134.5
+  yaw: 0.0
+  pitch: 0.0
+logoutlocation:
+  world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+  world-name: world
+  x: 80.13299
+  y: 64.0
+  z: 132.00851
+  yaw: 171.3255157470703
+  pitch: 22.801513671875

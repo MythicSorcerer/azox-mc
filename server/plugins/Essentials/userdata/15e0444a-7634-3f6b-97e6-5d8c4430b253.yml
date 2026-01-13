@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 12.23.20.238
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1768255058185
+  login: 1768254491452
+money: '1000'
+last-account-name: GayButtShrek
+geolocation: Santa Clara, California, United States
+lastlocation:
+  world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+  world-name: world
+  x: 13.5
+  y: 64.0
+  z: 132.5
+  yaw: 0.0
+  pitch: 0.0
+logoutlocation:
+  world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+  world-name: world
+  x: 6.699999988079071
+  y: 63.0
+  z: 143.46405841379908
+  yaw: -156.3756561279297
+  pitch: 27.299997329711914

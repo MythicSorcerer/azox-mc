@@ -1,0 +1,48 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+muted: false
+jailed: false
+ip-address: 24.130.240.199
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1768147640579
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1768166699193
+  login: 1768166573039
+money: '1000'
+last-account-name: PlanMC
+geolocation: San Jose, California, United States
+logoutlocation:
+  world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+  world-name: world
+  x: -126.74271096264808
+  y: 63.0
+  z: 122.88671992351672
+  yaw: 108.86920166015625
+  pitch: 26.901906967163086
+lastlocation:
+  world: 19229584-205e-4bc5-a675-e00bf90104d0
+  world-name: world_the_end
+  x: -2177.9348538754093
+  y: 148.0
+  z: 4622.17339812304
+  yaw: 103.97312927246094
+  pitch: 41.54435729980469
+homes:
+  home:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -123.86788852222699
+    y: 63.0
+    z: 124.00719621364286
+    yaw: 115.83596801757812
+    pitch: 28.941471099853516

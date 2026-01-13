@@ -1,0 +1,7 @@
+# ##                          ##
+# ##         EasyAuth         ##
+# ##     Technical Config     ##
+# ##                          ##
+
+# Hashed global password.
+global-password="$2a$12$tC//oLxlfTv9E8G34LVh4.9CD/Cj5Kr/JijzoA31E7SZxB3tVESiK"

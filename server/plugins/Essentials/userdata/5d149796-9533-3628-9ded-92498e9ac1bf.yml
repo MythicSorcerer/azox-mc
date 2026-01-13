@@ -1,0 +1,25 @@
+homes:
+  MUHAHAH:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -133.06451279092335
+    y: 61.0
+    z: 185.26609926857014
+    yaw: -117.7522
+    pitch: 2.249989
+  home:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: -133.06451279092335
+    y: 61.0
+    z: 185.26609926857014
+    yaw: -117.7522
+    pitch: 2.249989
+  amagriefer:
+    world: adc2eecc-4d01-40ee-8e57-fa3b47d307f1
+    world-name: world
+    x: 1.64348668869158
+    y: 69.0
+    z: 123.96072906128548
+    yaw: 66.29733
+    pitch: 39.6

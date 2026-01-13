@@ -1,0 +1,12 @@
+xp: 0.0
+health: 0.0
+hunger: 20
+saturation: 2.0
+location:
+  world: world
+  x: 51.6
+  y: 64.3
+  z: 130.9
+logType: DEATH
+version: v1_21_R8
+deathReason: ENTITY_ATTACK (blahblahyeah132)

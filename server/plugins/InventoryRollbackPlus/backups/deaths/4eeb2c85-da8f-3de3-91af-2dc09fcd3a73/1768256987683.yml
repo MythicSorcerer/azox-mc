@@ -1,0 +1,12 @@
+xp: 35.0
+health: 0.0
+hunger: 20
+saturation: 1.0
+location:
+  world: challenges
+  x: 5.3
+  y: 60.9
+  z: 7.6
+logType: DEATH
+version: v1_21_R8
+deathReason: ENTITY_ATTACK (Enderman)
